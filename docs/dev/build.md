@@ -100,7 +100,7 @@ After configuring you should be able to run make to build all targets.
  Archive-based packages should work on all platforms. On Linux deb and rpm info is set up, Flatpaks can be generated from the included file in deploy/linux and a `PKGBUILD` for Arch linux is generated in the build folder. On macos a dmg file will be created and signed. For windows WiX can be used to create an installer.
  
 [Qt]:https://www.qt.io
-[doxygen]:http://www.stack.nl/~dimitri/doxygen/
+[doxygen]:https://www.doxygen.nl/
 [cmake]:https://cmake.org/
 [openssl]:https://www.openssl.org/
 [libei]:https://gitlab.freedesktop.org/libinput/libei
